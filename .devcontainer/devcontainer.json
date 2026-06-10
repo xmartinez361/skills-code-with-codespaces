@@ -1,0 +1,4 @@
+{
+    "name": "Basic dev environment"
+    "image": "mcr.microsoft.com/devcontainers/base:debian"
+}
